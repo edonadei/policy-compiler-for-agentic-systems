@@ -1,5 +1,7 @@
 # Policy Compiler for Agentic Systems (PCAS)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25879413.svg)](https://doi.org/10.5281/zenodo.25879413)
+
 An independent implementation of the enforcement architecture described in
 [arxiv:2602.16708](https://arxiv.org/abs/2602.16708) — *Policy Compiler for Secure Agentic Systems*.
 
