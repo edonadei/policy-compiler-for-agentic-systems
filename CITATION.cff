@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+title: "Policy Compiler for Agentic Systems (PCAS)"
+message: "If you use this independent PCAS Datalog reference monitor implementation in your research, please cite it using the metadata from this file."
+type: software
+authors:
+  - given-names: Emrick
+    family-names: Donadei
+    alias: edonadei
+    orcid: "https://orcid.org/0009-0004-8854-9133"
+    website: "https://edonadei.com"
+repository-code: "https://github.com/edonadei/policy-compiler-for-agentic-systems"
+url: "https://edonadei.com/blog/policies-for-the-agentic-layer/"
+abstract: "An independent Python implementation of a Datalog taint-tracking reference monitor and causal dependency graph enforcement layer for securing AI agent tool calls against prompt injection and cross-tool data exfiltration."
+keywords:
+  - ai-security
+  - agentic-security
+  - runtime-policy-enforcement
+  - datalog
+  - information-flow-control
+  - prompt-injection
+date-released: "2026-02-23"
+references:
+  - type: article
+    title: "Formal Policy Enforcement for Agentic Systems"
+    authors:
+      - given-names: Nils
+        family-names: Palumbo
+      - given-names: Sarthak
+        family-names: Choudhary
+      - given-names: Jihye
+        family-names: Choi
+      - given-names: Guy
+        family-names: Amir
+      - given-names: Prasad
+        family-names: Chalasani
+      - given-names: Isil
+        family-names: Dillig
+      - given-names: Somesh
+        family-names: Jha
+    identifiers:
+      - type: other
+        value: "arXiv:2602.16708"
+    url: "https://arxiv.org/abs/2602.16708"
+    year: 2026
